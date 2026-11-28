@@ -1,0 +1,6 @@
+[
+  { "name": "1-kitchen-run.jpg", "query": "?shot=kitchen&seed=41" },
+  { "name": "2-title.jpg", "query": "?shot=title&seed=41" },
+  { "name": "3-orchard-run.jpg", "query": "?shot=orchard&seed=41" },
+  { "name": "4-escaped.jpg", "query": "?shot=escaped&seed=41" }
+]

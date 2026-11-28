@@ -1,0 +1,7 @@
+.env
+.makefun-kit/
+node_modules/
+out/
+playwright-report/
+test-results/
+

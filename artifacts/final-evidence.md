@@ -4,6 +4,8 @@
 
 An original offline Canvas 2D runner: Marmalade crosses the moonlit orchard, lantern barn and farmhouse kitchen while Farmer Moss closes the gap. The playable page is `game/index.html`; no CDN, image host, font host or external runtime asset is used.
 
+Local commit: `0ed69bb7d13bec758806c697ffcd80500468f712`.
+
 ## Required visible states
 
 | State | Evidence |

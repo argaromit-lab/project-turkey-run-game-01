@@ -1,4 +1,4 @@
-﻿# Not on the Menu
+﻿# Entry for turkey-run-game-01
 
 [![make.fun Â· turkey-run-game-01](https://make.fun)](https://make.fun{Slug}?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 [![rank](https://make.fun)](https://make.fun{Slug}/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
